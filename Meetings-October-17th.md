@@ -8,7 +8,7 @@
     * Un peu comme la fondation Apache avec ses projets
 4. Les deux projets principaux qui émergent sont 
     * **Meta-graph** : le projet initialement appelé Metada, qui vise à montrer à qui appartiennent les médias, i.e. l'extension actuelle
-    * **Meta-topic** : utiliser du NLP pour pouvoir voir à quel point un média donné parle d'un sujet, en bien ou en mal
+    * **Meta-topic** : utiliser du NLP (traitement automatique du langage, IA sur le texte) pour pouvoir voir à quel point un média donné parle d'un sujet, en bien ou en mal (sentiment analysis)
       * **[Sami](https://github.com/sammous) est intéressé par mener la discussion sur ce sujet, au sein de Metada**
 5. Dans un second temps il faudra s'intéresser aux journalistes, leurs formations/rédactions passées, peut-être aller plus loin (intérêts personnels extérieurs?)
 6. Il faut donc mener une réflexion de "**branding**" sur la structuration du projet, le choix des noms et d'une identité (les noms ci-dessus sont temporaires)
