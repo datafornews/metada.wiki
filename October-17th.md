@@ -1,4 +1,6 @@
 (English below)
+Si vous avez un compte Github, mettre une star à ce repository aide sa visibilité!
+If you have a Github account, do star this repository as it helps making it more visible!
 
 # Présentation de Metada
 
