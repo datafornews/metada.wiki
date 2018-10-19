@@ -19,8 +19,6 @@
 2. Créer les **persona** utilisateurs pour fixer les features
 3. Quand le nom sera trouvé on pourra **lancer la V1**
     *  Quels Médias/Journalistes seront prêts à retwetter, partager, faire un sujet
-        *  Usbek et Rica?
-        *  Slate.fr?
 4. Il faut arriver à développer une **communauté de dev pour m'aider dans l'avancée vers une v1.5** avec une base de donnée collaborative
     *  Lancement pourra aider
     *  Il faut cleaner le github, faciliter la contribution
